@@ -10,33 +10,6 @@
 <atom:link href="https://reminiscenza.github.io/meucaderno/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 17 Dec 2026 03:00:00 GMT</lastBuildDate>
-<item>
-  <title>Título do Post</title>
-  <link>https://reminiscenza.github.io/meucaderno/posts/matematica/teste/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>Lorem Ipsum Lorem Ipsum</p>
-<p><img src="https://latex.codecogs.com/png.latex?f:%20%5Cmathbb%7BR%7D%5EN%20%5Cto%20%5Cmathbb%7BR%7D"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B%5Cmathbb%7BC%7D%7D%20e%5E%7B-z%5E2%7D%20%5C,%20dz%0A"></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://reminiscenza.github.io/meucaderno/posts/matematica/teste/Gamma.png" class="img-fluid figure-img" style="width:70.0%"></p>
-<figcaption>Legenda da imagem</figcaption>
-</figure>
-</div>
-
-
-
- ]]></description>
-  <category>Matemática</category>
-  <guid>https://reminiscenza.github.io/meucaderno/posts/matematica/teste/</guid>
-  <pubDate>Thu, 17 Dec 2026 03:00:00 GMT</pubDate>
-  <media:content url="https://reminiscenza.github.io/meucaderno/posts/matematica/teste/Gamma.png" medium="image" type="image/png" height="113" width="144"/>
-</item>
+<lastBuildDate>Fri, 18 Dec 2026 02:39:08 GMT</lastBuildDate>
 </channel>
 </rss>
