@@ -1,0 +1,9 @@
+---
+title: "Filosofia"
+listing:
+  contents: posts/filosofia
+  sort: "date desc"
+  type: default
+  categories: true
+---
+

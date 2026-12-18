@@ -1,0 +1,9 @@
+---
+title: "Miscêlanea"
+listing:
+  contents: posts/misc
+  sort: "date desc"
+  type: default
+  categories: true
+---
+

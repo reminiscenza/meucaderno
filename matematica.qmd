@@ -1,0 +1,9 @@
+---
+title: "Matemática"
+listing:
+  contents: posts/matematica
+  sort: "date desc"
+  type: default
+  categories: true
+---
+

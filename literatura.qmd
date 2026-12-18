@@ -1,0 +1,9 @@
+---
+title: "Literatura"
+listing:
+  contents: posts/literatura
+  sort: "date desc"
+  type: default
+  categories: true
+---
+

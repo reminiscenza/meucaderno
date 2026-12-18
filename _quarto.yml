@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Meu Caderno"
+  site-url: "https://reminiscenza.github.io/meucaderno"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: matematica.qmd
+        text: Matemática
+      - href: literatura.qmd
+        text: Literatura
+      - href: filosofia.qmd
+        text: Filosofia
+      - href: musica.qmd
+        text: Música
+    right:
+      - href: about.qmd
+        text: Sobre
+      - icon: github
+        href: https://github.com/reminiscenza/meucaderno
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    html-math-method: katex
+    toc: true
+    page-layout: article

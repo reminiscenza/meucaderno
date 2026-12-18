@@ -1,0 +1,9 @@
+---
+title: "Música"
+listing:
+  contents: posts/musica
+  sort: "date desc"
+  type: default
+  categories: true
+---
+

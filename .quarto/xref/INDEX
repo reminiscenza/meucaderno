@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "6cb67e8e"
+  },
+  "about.qmd": {
+    "about.html": "7333309b"
+  },
+  "matematica.qmd": {
+    "matematica.html": "e043f341"
+  },
+  "literatura.qmd": {
+    "literatura.html": "07b8f891"
+  },
+  "filosofia.qmd": {
+    "filosofia.html": "56026402"
+  },
+  "musica.qmd": {
+    "musica.html": "8b0c42f4"
+  },
+  "misc.qmd": {
+    "misc.html": "5a8aa579"
+  }
+}
