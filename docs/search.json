@@ -18,14 +18,21 @@
     "href": "matematica.html",
     "title": "Matemática",
     "section": "",
-    "text": "No matching items"
+    "text": "Título do Post\n\n\n\nMatemática\n\n\n\n\nResumo curto do texto.\n\n\n\n\n\n\nDec 17, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/matematica/teste/index.html",
+    "href": "posts/matematica/teste/index.html",
+    "title": "Título do Post",
+    "section": "",
+    "text": "Lorem Ipsum Lorem Ipsum\nf: \\mathbb{R}^N \\to \\mathbb{R}\n\n\\int_{\\mathbb{C}} e^{-z^2} \\, dz\n\n\n\n\nLegenda da imagem"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Meu Caderno",
     "section": "",
-    "text": "No matching items"
+    "text": "Título do Post\n\n\n\nMatemática\n\n\n\n\nResumo curto do texto.\n\n\n\n\n\n\nDec 17, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "about.html",

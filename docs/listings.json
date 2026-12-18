@@ -9,11 +9,15 @@
   },
   {
     "listing": "/matematica.html",
-    "items": []
+    "items": [
+      "/posts/matematica/teste/index.html"
+    ]
   },
   {
     "listing": "/index.html",
-    "items": []
+    "items": [
+      "/posts/matematica/teste/index.html"
+    ]
   },
   {
     "listing": "/literatura.html",

@@ -1,40 +1,270 @@
+:root {
+  --papel: #f6f3ed;
+  --papel-sutil: #efeae0;
+  --tinta: #232220;
+  --tinta-suave: #5f5b53;
+  --tinta-clara: #8a8478;
+  --filete: #dcd6c9;
+  --tinta-azul: #2b4560;
+  --tinta-azul-escura: #1d3147;
+  --fonte-texto: "EB Garamond", "Georgia", "Liberation Serif", serif;
+  --fonte-ui: "Inter", "Helvetica Neue", system-ui, sans-serif;
+  --fonte-mono: "JuliaMono", "JetBrains Mono", "Fira Code", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  background-color: #faf9f6;
-  color: #1f1f1f;
-  font-family: "Georgia", "Liberation Serif", serif;
-  line-height: 1.7;
+  background-color: var(--papel);
+  color: var(--tinta);
+  font-family: var(--fonte-texto);
+  font-size: 1.08rem;
+  line-height: 1.72;
+  font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
+::selection {
+  background-color: rgba(43, 69, 96, 0.16);
+  color: var(--tinta);
+}
 
 .navbar {
-  background-color: #faf9f6 !important;
-  border-bottom: 1px solid #e0ddd5;
+  background-color: rgba(246, 243, 237, 0.94) !important;
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--filete);
+  min-height: 3.7rem;
+  padding-inline: 1.25rem;
 }
 
-.navbar-brand, .nav-link {
-  color: #1f1f1f !important;
-  font-family: "Inter", "Helvetica Neue", sans-serif;
-  font-size: 0.95rem;
+.navbar-brand {
+  font-family: var(--fonte-texto) !important;
+  font-size: 1.18rem !important;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  color: var(--tinta) !important;
+  margin-right: 2rem;
 }
 
-.nav-link:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.navbar-nav {
+  gap: 0.35rem;
 }
 
+.navbar .nav-link {
+  font-family: var(--fonte-ui) !important;
+  font-size: 0.84rem !important;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  color: var(--tinta-suave) !important;
+  padding: 0.45rem 0.65rem !important;
+  position: relative;
+  transition: color 0.18s ease;
+}
 
-a {
-  color: #2c4a6e;
+.navbar .nav-link:hover {
+  color: var(--tinta) !important;
   text-decoration: none;
 }
 
-a:hover {
-  text-decoration: underline;
+.navbar .nav-link.active {
+  color: var(--tinta) !important;
+  font-weight: 500;
 }
 
+.navbar .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0.65rem;
+  right: 0.65rem;
+  bottom: 0.12rem;
+  height: 1.5px;
+  background-color: var(--tinta-azul);
+  opacity: 0.85;
+}
 
-h1, h2, h3 {
+.navbar .bi,
+.quarto-navbar-tools .quarto-navigation-tool {
+  color: var(--tinta-suave) !important;
+  transition: color 0.18s ease;
+}
+
+.navbar .bi:hover,
+.quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: var(--tinta) !important;
+}
+
+#quarto-content {
+padding-top: 2.2rem;
+padding-bottom: 4rem;
+}
+
+.title-block-banner {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--filete);
+  padding-top: 1.8rem;
+  padding-bottom: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+h1.title {
+  font-family: var(--fonte-texto);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  color: var(--tinta);
+}
+
+.subtitle {
+  font-family: var(--fonte-texto);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--tinta-suave);
+  margin-top: 0.5rem;
+}
+
+.quarto-title-meta {
+  font-family: var(--fonte-ui);
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: var(--tinta-suave);
+  border-top: 1px solid var(--filete);
+  padding-top: 0.9rem;
+  margin-top: 1.4rem;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--fonte-texto);
+  color: var(--tinta);
   font-weight: 500;
   letter-spacing: -0.01em;
 }
+
+h2 {
+  font-size: 1.55rem;
+  margin-top: 2.4rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--filete);
+}
+
+h3 {
+  font-size: 1.24rem;
+  font-style: italic;
+  margin-top: 1.8rem;
+  margin-bottom: 0.6rem;
+}
+
+p {
+  margin-bottom: 1.18rem;
+}
+
+a {
+  color: var(--tinta-azul);
+  text-decoration: underline;
+  text-decoration-color: rgba(43, 69, 96, 0.32);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+a:hover {
+  color: var(--tinta-azul-escura);
+  text-decoration-color: var(--tinta-azul-escura);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--filete);
+  margin: 2.5rem auto;
+  width: 35%;
+}
+
+blockquote {
+  border-left: 2px solid var(--tinta-azul);
+  background-color: var(--papel-sutil);
+  padding: 0.9rem 1.25rem;
+  margin: 1.6rem 0;
+  color: #36332e;
+  font-style: italic;
+  border-radius: 0 3px 3px 0;
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+pre, code {
+  font-family: var(--fonte-mono);
+  font-size: 0.88em;
+}
+
+p code, li code {
+  background-color: var(--papel-sutil);
+  padding: 0.12em 0.38em;
+  border-radius: 3px;
+  color: #2f2c27;
+}
+
+pre.sourceCode, div.sourceCode {
+  background-color: var(--papel-sutil) !important;
+  border: 1px solid var(--filete);
+  border-radius: 3px;
+}
+
+.math.display {
+  margin: 1.35rem 0;
+  overflow-x: auto;
+}
+
+.quarto-listing .quarto-post {
+  border-bottom: 1px solid var(--filete);
+  padding: 1.35rem 0;
+}
+
+.quarto-listing .quarto-post .listing-title {
+  font-family: var(--fonte-texto);
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+.quarto-listing .quarto-post .listing-title a {
+  color: var(--tinta);
+  text-decoration: none;
+}
+
+.quarto-listing .quarto-post .listing-title a:hover {
+  color: var(--tinta-azul);
+}
+
+.quarto-listing .quarto-post .listing-description {
+  color: var(--tinta-suave);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.quarto-listing .quarto-post .listing-date,
+.quarto-listing .quarto-post .listing-author {
+  font-family: var(--fonte-ui);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: var(--tinta-clara);
+}
+
+.quarto-category {
+  font-family: var(--fonte-ui) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.03em;
+  color: var(--tinta-suave) !important;
+  border: 1px solid var(--filete) !important;
+  background-color: transparent !important;
+  border-radius: 2px !important;
+  padding: 0.18rem 0.48rem !important;
+}
+
+.
